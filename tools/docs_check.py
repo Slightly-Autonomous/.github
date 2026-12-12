@@ -30,6 +30,7 @@ FENCE = re.compile(r"```(?:bash|sh|shell|console|zsh)?\n(.*?)```", re.S)
 HEADING = re.compile(r"^#{1,6}\s+(.*)$", re.M)
 SCRIPT = re.compile(r"(?:^|[\s;&(])(?:python3?|node|bash|sh)\s+(?:-[\w-]+\s+)*((?:\./)?[\w./-]+\.(?:py|mjs|js|cjs|sh|ts))\b")
 PKG = re.compile(r"(?:^|[\s;&(])(pnpm|npm|yarn)\s+((?:-C|--dir|--prefix|--filter|-F)\s+\S+\s+)*(?:run\s+)?([\w:.-]+)")
+BUILD_DIRS = {"dist", "build", "out", "target", ".next", "node_modules", "bazel-bin"}  # made by a build, not committed
 NPM_BUILTIN = {"install", "i", "add", "ci", "exec", "dlx", "x", "create", "init", "test", "publish", "link", "remove", "update", "why",
                "list", "ls", "outdated", "audit", "version", "pack", "config", "store", "-r", "--recursive", "build"}
 
@@ -108,7 +109,7 @@ def check_commands(repo: str, path: str, text: str) -> List[str]:
                 continue
             for m in SCRIPT.finditer(line):
                 f = m.group(1)
-                if f.startswith(("/", "~")) or "<" in f or "path/to" in f:
+                if f.startswith(("/", "~")) or "<" in f or "path/to" in f or BUILD_DIRS & set(f.split("/")):
                     continue
                 if not os.path.exists(os.path.join(repo, f)) and not os.path.exists(os.path.join(repo, os.path.dirname(path), f)):
                     errs.append(f"{path}: command runs {f}, which doesn't exist")

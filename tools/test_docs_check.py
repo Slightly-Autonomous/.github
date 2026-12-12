@@ -46,6 +46,11 @@ class DocsCheckTests(unittest.TestCase):
                      "over its limit", "describes src/"):
             self.assertIn(want, errs)
 
+    def test_build_outputs_are_not_required(self):
+        text = open(os.path.join(self.r, "README.md")).read()
+        self.w("README.md", text.replace("pnpm dev", "pnpm dev\nnode packages/cli/dist/cli.js mcp\nnode build/x.js"))
+        self.assertEqual(dc.check(self.r)["errors"], [])
+
     def test_drift_and_change_warning(self):
         self.w("src/cli.py", "print(2)\n"); sh(self.r, "commit", "-qam", "change cli")
         r = dc.check(self.r, base="HEAD~1")
