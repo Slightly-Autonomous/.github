@@ -1,59 +1,48 @@
-<svg xmlns="http://www.w3.org/2000/svg" width="1280" height="470" viewBox="0 0 1280 470" role="img" aria-labelledby="t d">
+<svg xmlns="http://www.w3.org/2000/svg" width="1280" height="420" viewBox="0 0 1280 420" role="img" aria-labelledby="t d">
 <title id="t">Slightly Autonomous capability lineage</title>
-<desc id="d">Talos's PCB tooling was spun out as Copperline. Copperline's UI sweep was extracted as watchingeye. watchingeye now verifies Talos's web UI, closing the loop.</desc>
+<desc id="d">Talos needed circuit boards and a way to check its interface. Each became its own program, in parallel: Copperline designs Talos's boards, watchingeye checks Talos's web UI. Both carry forward to the next program.</desc>
 <defs>
-  <pattern id="fine" width="16" height="16" patternUnits="userSpaceOnUse"><path d="M16 0H0V16" fill="none" stroke="#151A1D" stroke-width="1"/></pattern>
-  <pattern id="major" width="80" height="80" patternUnits="userSpaceOnUse"><path d="M80 0H0V80" fill="none" stroke="#1D2428" stroke-width="1"/></pattern>
-  <radialGradient id="vignette" cx="50%" cy="45%" r="75%"><stop offset="0.55" stop-color="#000" stop-opacity="0"/><stop offset="1" stop-color="#000" stop-opacity="0.55"/></radialGradient>
-  <filter id="glow" x="-200%" y="-200%" width="500%" height="500%"><feGaussianBlur stdDeviation="2.4" result="b"/><feMerge><feMergeNode in="b"/><feMergeNode in="b"/><feMergeNode in="SourceGraphic"/></feMerge></filter>
-  <marker id="arrow" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse"><path d="M0 1L9 5L0 9" fill="none" stroke="#8C979D" stroke-width="1.4"/></marker>
-  
+  <pattern id="fine" width="16" height="16" patternUnits="userSpaceOnUse"><path d="M16 0H0V16" fill="none" stroke="#1D1C19" stroke-width="1"/></pattern>
+  <pattern id="major" width="80" height="80" patternUnits="userSpaceOnUse"><path d="M80 0H0V80" fill="none" stroke="#262521" stroke-width="1"/></pattern>
+  <marker id="arrow" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse"><path d="M0 1L9 5L0 9" fill="none" stroke="#A8A296" stroke-width="1.4"/></marker>
+  <marker id="arrow-signal" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse"><path d="M0 1L9 5L0 9" fill="none" stroke="#E0612B" stroke-width="1.4"/></marker>
 </defs>
-<rect width="1280" height="470" fill="#0B0D0E"/>
-<rect width="1280" height="470" fill="url(#fine)"/>
-<rect width="1280" height="470" fill="url(#major)"/>
-<rect width="1280" height="470" fill="url(#vignette)"/>
-<rect x="16" y="16" width="1248" height="438" fill="none" stroke="#2A3337" stroke-width="1"/>
-<path d="M32 16v3M32 454v-3M48 16v3M48 454v-3M64 16v3M64 454v-3M80 16v3M80 454v-3M96 16v7M96 454v-7M112 16v3M112 454v-3M128 16v3M128 454v-3M144 16v3M144 454v-3M160 16v3M160 454v-3M176 16v7M176 454v-7M192 16v3M192 454v-3M208 16v3M208 454v-3M224 16v3M224 454v-3M240 16v3M240 454v-3M256 16v7M256 454v-7M272 16v3M272 454v-3M288 16v3M288 454v-3M304 16v3M304 454v-3M320 16v3M320 454v-3M336 16v7M336 454v-7M352 16v3M352 454v-3M368 16v3M368 454v-3M384 16v3M384 454v-3M400 16v3M400 454v-3M416 16v7M416 454v-7M432 16v3M432 454v-3M448 16v3M448 454v-3M464 16v3M464 454v-3M480 16v3M480 454v-3M496 16v7M496 454v-7M512 16v3M512 454v-3M528 16v3M528 454v-3M544 16v3M544 454v-3M560 16v3M560 454v-3M576 16v7M576 454v-7M592 16v3M592 454v-3M608 16v3M608 454v-3M624 16v3M624 454v-3M640 16v3M640 454v-3M656 16v7M656 454v-7M672 16v3M672 454v-3M688 16v3M688 454v-3M704 16v3M704 454v-3M720 16v3M720 454v-3M736 16v7M736 454v-7M752 16v3M752 454v-3M768 16v3M768 454v-3M784 16v3M784 454v-3M800 16v3M800 454v-3M816 16v7M816 454v-7M832 16v3M832 454v-3M848 16v3M848 454v-3M864 16v3M864 454v-3M880 16v3M880 454v-3M896 16v7M896 454v-7M912 16v3M912 454v-3M928 16v3M928 454v-3M944 16v3M944 454v-3M960 16v3M960 454v-3M976 16v7M976 454v-7M992 16v3M992 454v-3M1008 16v3M1008 454v-3M1024 16v3M1024 454v-3M1040 16v3M1040 454v-3M1056 16v7M1056 454v-7M1072 16v3M1072 454v-3M1088 16v3M1088 454v-3M1104 16v3M1104 454v-3M1120 16v3M1120 454v-3M1136 16v7M1136 454v-7M1152 16v3M1152 454v-3M1168 16v3M1168 454v-3M1184 16v3M1184 454v-3M1200 16v3M1200 454v-3M1216 16v7M1216 454v-7M1232 16v3M1232 454v-3M1248 16v3M1248 454v-3M16 32h3M1264 32h-3M16 48h3M1264 48h-3M16 64h3M1264 64h-3M16 80h3M1264 80h-3M16 96h7M1264 96h-7M16 112h3M1264 112h-3M16 128h3M1264 128h-3M16 144h3M1264 144h-3M16 160h3M1264 160h-3M16 176h7M1264 176h-7M16 192h3M1264 192h-3M16 208h3M1264 208h-3M16 224h3M1264 224h-3M16 240h3M1264 240h-3M16 256h7M1264 256h-7M16 272h3M1264 272h-3M16 288h3M1264 288h-3M16 304h3M1264 304h-3M16 320h3M1264 320h-3M16 336h7M1264 336h-7M16 352h3M1264 352h-3M16 368h3M1264 368h-3M16 384h3M1264 384h-3M16 400h3M1264 400h-3M16 416h7M1264 416h-7M16 432h3M1264 432h-3M16 448h3M1264 448h-3" stroke="#2A3337" stroke-width="1"/>
-<path d="M6 16h20M16 6v20" stroke="#5E6A70" stroke-width="1"/><circle cx="16" cy="16" r="4" fill="none" stroke="#5E6A70" stroke-width="1"/>
-<path d="M1254 16h20M1264 6v20" stroke="#5E6A70" stroke-width="1"/><circle cx="1264" cy="16" r="4" fill="none" stroke="#5E6A70" stroke-width="1"/>
-<path d="M6 454h20M16 444v20" stroke="#5E6A70" stroke-width="1"/><circle cx="16" cy="454" r="4" fill="none" stroke="#5E6A70" stroke-width="1"/>
-<path d="M1254 454h20M1264 444v20" stroke="#5E6A70" stroke-width="1"/><circle cx="1264" cy="454" r="4" fill="none" stroke="#5E6A70" stroke-width="1"/>
-<text x="48.0" y="56.0" font-family="ui-monospace, SFMono-Regular, Menlo, Consolas, 'Liberation Mono', monospace" font-size="11" font-weight="400" fill="#8C979D" text-anchor="start" letter-spacing="2.5">DWG SA-002  ·  CAPABILITY LINEAGE</text>
-<text x="1232.0" y="56.0" font-family="ui-monospace, SFMono-Regular, Menlo, Consolas, 'Liberation Mono', monospace" font-size="10.5" font-weight="400" fill="#5E6A70" text-anchor="end" letter-spacing="1.5">RECORDED, NOT PROJECTED</text>
-<rect x="80.0" y="125.0" width="300" height="150" fill="#101416" stroke="#2A3337" stroke-width="1"/>
-<path d="M80.0 133.0V125.0H88.0M372.0 125.0H380.0V133.0M80.0 267.0V275.0H88.0M372.0 275.0H380.0V267.0" fill="none" stroke="#8C979D" stroke-width="1.4"/>
-<text x="96.0" y="149.0" font-family="ui-monospace, SFMono-Regular, Menlo, Consolas, 'Liberation Mono', monospace" font-size="10.5" font-weight="400" fill="#5E6A70" text-anchor="start" letter-spacing="2">SA-01</text>
-<text x="96.0" y="171.0" font-family="ui-monospace, SFMono-Regular, Menlo, Consolas, 'Liberation Mono', monospace" font-size="17" font-weight="700" fill="#E2E6E8" text-anchor="start" letter-spacing="3">TALOS</text>
-<text x="96.0" y="193.0" font-family="ui-monospace, SFMono-Regular, Menlo, Consolas, 'Liberation Mono', monospace" font-size="11.5" font-weight="400" fill="#8C979D" text-anchor="start">local-first spatial security</text>
-<text x="96.0" y="210.0" font-family="ui-monospace, SFMono-Regular, Menlo, Consolas, 'Liberation Mono', monospace" font-size="11.5" font-weight="400" fill="#8C979D" text-anchor="start">sensor nodes · hub · digital twin</text>
-<text x="96.0" y="261.0" font-family="ui-monospace, SFMono-Regular, Menlo, Consolas, 'Liberation Mono', monospace" font-size="10" font-weight="400" fill="#2C8A55" text-anchor="start" letter-spacing="1.5">S-03 · S-04</text>
-<rect x="490.0" y="125.0" width="300" height="150" fill="#101416" stroke="#2A3337" stroke-width="1"/>
-<path d="M490.0 133.0V125.0H498.0M782.0 125.0H790.0V133.0M490.0 267.0V275.0H498.0M782.0 275.0H790.0V267.0" fill="none" stroke="#8C979D" stroke-width="1.4"/>
-<text x="506.0" y="149.0" font-family="ui-monospace, SFMono-Regular, Menlo, Consolas, 'Liberation Mono', monospace" font-size="10.5" font-weight="400" fill="#5E6A70" text-anchor="start" letter-spacing="2">SA-02</text>
-<text x="506.0" y="171.0" font-family="ui-monospace, SFMono-Regular, Menlo, Consolas, 'Liberation Mono', monospace" font-size="17" font-weight="700" fill="#E2E6E8" text-anchor="start" letter-spacing="3">COPPERLINE</text>
-<text x="506.0" y="193.0" font-family="ui-monospace, SFMono-Regular, Menlo, Consolas, 'Liberation Mono', monospace" font-size="11.5" font-weight="400" fill="#8C979D" text-anchor="start">circuit boards, designed by</text>
-<text x="506.0" y="210.0" font-family="ui-monospace, SFMono-Regular, Menlo, Consolas, 'Liberation Mono', monospace" font-size="11.5" font-weight="400" fill="#8C979D" text-anchor="start">a person and an agent together</text>
-<text x="506.0" y="261.0" font-family="ui-monospace, SFMono-Regular, Menlo, Consolas, 'Liberation Mono', monospace" font-size="10" font-weight="400" fill="#2C8A55" text-anchor="start" letter-spacing="1.5">S-01 · S-03</text>
-<rect x="900.0" y="125.0" width="300" height="150" fill="#101416" stroke="#2A3337" stroke-width="1"/>
-<path d="M900.0 133.0V125.0H908.0M1192.0 125.0H1200.0V133.0M900.0 267.0V275.0H908.0M1192.0 275.0H1200.0V267.0" fill="none" stroke="#8C979D" stroke-width="1.4"/>
-<text x="916.0" y="149.0" font-family="ui-monospace, SFMono-Regular, Menlo, Consolas, 'Liberation Mono', monospace" font-size="10.5" font-weight="400" fill="#5E6A70" text-anchor="start" letter-spacing="2">SA-03</text>
-<text x="916.0" y="171.0" font-family="ui-monospace, SFMono-Regular, Menlo, Consolas, 'Liberation Mono', monospace" font-size="17" font-weight="700" fill="#E2E6E8" text-anchor="start" letter-spacing="3">WATCHINGEYE</text>
-<text x="916.0" y="193.0" font-family="ui-monospace, SFMono-Regular, Menlo, Consolas, 'Liberation Mono', monospace" font-size="11.5" font-weight="400" fill="#8C979D" text-anchor="start">agentic UI verification</text>
-<text x="916.0" y="210.0" font-family="ui-monospace, SFMono-Regular, Menlo, Consolas, 'Liberation Mono', monospace" font-size="11.5" font-weight="400" fill="#8C979D" text-anchor="start">for web apps</text>
-<text x="916.0" y="261.0" font-family="ui-monospace, SFMono-Regular, Menlo, Consolas, 'Liberation Mono', monospace" font-size="10" font-weight="400" fill="#2C8A55" text-anchor="start" letter-spacing="1.5">S-04 · S-02</text>
-<path id="e380" d="M380 200H490" stroke="#8C979D" stroke-width="1.2" marker-end="url(#arrow)"/>
-<text x="435.0" y="178.0" font-family="ui-monospace, SFMono-Regular, Menlo, Consolas, 'Liberation Mono', monospace" font-size="9.5" font-weight="400" fill="#8C979D" text-anchor="middle" letter-spacing="1.2">PCB TOOLING</text>
-<text x="435.0" y="190.0" font-family="ui-monospace, SFMono-Regular, Menlo, Consolas, 'Liberation Mono', monospace" font-size="9.5" font-weight="400" fill="#8C979D" text-anchor="middle" letter-spacing="1.2">SPUN OUT</text>
-<circle r="2.6" fill="#4BE38A" filter="url(#glow)"><animateMotion dur="3.2s" begin="0s" repeatCount="indefinite"><mpath href="#e380"/></animateMotion></circle>
-<path id="e790" d="M790 200H900" stroke="#8C979D" stroke-width="1.2" marker-end="url(#arrow)"/>
-<text x="845.0" y="178.0" font-family="ui-monospace, SFMono-Regular, Menlo, Consolas, 'Liberation Mono', monospace" font-size="9.5" font-weight="400" fill="#8C979D" text-anchor="middle" letter-spacing="1.2">UI SWEEP</text>
-<text x="845.0" y="190.0" font-family="ui-monospace, SFMono-Regular, Menlo, Consolas, 'Liberation Mono', monospace" font-size="9.5" font-weight="400" fill="#8C979D" text-anchor="middle" letter-spacing="1.2">EXTRACTED</text>
-<circle r="2.6" fill="#4BE38A" filter="url(#glow)"><animateMotion dur="3.2s" begin="0s" repeatCount="indefinite"><mpath href="#e790"/></animateMotion></circle>
-<path id="ret" d="M1050 275V346Q1050 366 1030 366H250Q230 366 230 346V275" fill="none" stroke="#2C8A55" stroke-width="1.4" marker-end="url(#arrow)"/>
-<circle r="3.5" fill="#4BE38A" filter="url(#glow)"><animateMotion dur="7s" begin="0s" repeatCount="indefinite"><mpath href="#ret"/></animateMotion></circle>
-<rect x="500" y="356" width="280" height="20" fill="#0B0D0E"/>
-<text x="640.0" y="370.0" font-family="ui-monospace, SFMono-Regular, Menlo, Consolas, 'Liberation Mono', monospace" font-size="10.5" font-weight="400" fill="#4BE38A" text-anchor="middle" letter-spacing="1.8">NOW VERIFIES TALOS'S WEB UI</text>
-<text x="48.0" y="414.0" font-family="ui-monospace, SFMono-Regular, Menlo, Consolas, 'Liberation Mono', monospace" font-size="10.5" font-weight="400" fill="#5E6A70" text-anchor="start">Talos needed circuit boards, and its board tooling became Copperline. Copperline needed its interface checked, and that became watchingeye.</text>
-<text x="48.0" y="431.0" font-family="ui-monospace, SFMono-Regular, Menlo, Consolas, 'Liberation Mono', monospace" font-size="10.5" font-weight="400" fill="#5E6A70" text-anchor="start">watchingeye now checks Talos. Each project left the laboratory more capable than it found it.</text>
+<rect width="1280" height="420" fill="#161512"/>
+<rect width="1280" height="420" fill="url(#fine)"/>
+<rect width="1280" height="420" fill="url(#major)"/>
+<rect x="16" y="16" width="1248" height="388" fill="none" stroke="#3B3934" stroke-width="1"/>
+<path d="M32 16v3M32 404v-3M48 16v3M48 404v-3M64 16v3M64 404v-3M80 16v3M80 404v-3M96 16v7M96 404v-7M112 16v3M112 404v-3M128 16v3M128 404v-3M144 16v3M144 404v-3M160 16v3M160 404v-3M176 16v7M176 404v-7M192 16v3M192 404v-3M208 16v3M208 404v-3M224 16v3M224 404v-3M240 16v3M240 404v-3M256 16v7M256 404v-7M272 16v3M272 404v-3M288 16v3M288 404v-3M304 16v3M304 404v-3M320 16v3M320 404v-3M336 16v7M336 404v-7M352 16v3M352 404v-3M368 16v3M368 404v-3M384 16v3M384 404v-3M400 16v3M400 404v-3M416 16v7M416 404v-7M432 16v3M432 404v-3M448 16v3M448 404v-3M464 16v3M464 404v-3M480 16v3M480 404v-3M496 16v7M496 404v-7M512 16v3M512 404v-3M528 16v3M528 404v-3M544 16v3M544 404v-3M560 16v3M560 404v-3M576 16v7M576 404v-7M592 16v3M592 404v-3M608 16v3M608 404v-3M624 16v3M624 404v-3M640 16v3M640 404v-3M656 16v7M656 404v-7M672 16v3M672 404v-3M688 16v3M688 404v-3M704 16v3M704 404v-3M720 16v3M720 404v-3M736 16v7M736 404v-7M752 16v3M752 404v-3M768 16v3M768 404v-3M784 16v3M784 404v-3M800 16v3M800 404v-3M816 16v7M816 404v-7M832 16v3M832 404v-3M848 16v3M848 404v-3M864 16v3M864 404v-3M880 16v3M880 404v-3M896 16v7M896 404v-7M912 16v3M912 404v-3M928 16v3M928 404v-3M944 16v3M944 404v-3M960 16v3M960 404v-3M976 16v7M976 404v-7M992 16v3M992 404v-3M1008 16v3M1008 404v-3M1024 16v3M1024 404v-3M1040 16v3M1040 404v-3M1056 16v7M1056 404v-7M1072 16v3M1072 404v-3M1088 16v3M1088 404v-3M1104 16v3M1104 404v-3M1120 16v3M1120 404v-3M1136 16v7M1136 404v-7M1152 16v3M1152 404v-3M1168 16v3M1168 404v-3M1184 16v3M1184 404v-3M1200 16v3M1200 404v-3M1216 16v7M1216 404v-7M1232 16v3M1232 404v-3M1248 16v3M1248 404v-3M16 32h3M1264 32h-3M16 48h3M1264 48h-3M16 64h3M1264 64h-3M16 80h3M1264 80h-3M16 96h7M1264 96h-7M16 112h3M1264 112h-3M16 128h3M1264 128h-3M16 144h3M1264 144h-3M16 160h3M1264 160h-3M16 176h7M1264 176h-7M16 192h3M1264 192h-3M16 208h3M1264 208h-3M16 224h3M1264 224h-3M16 240h3M1264 240h-3M16 256h7M1264 256h-7M16 272h3M1264 272h-3M16 288h3M1264 288h-3M16 304h3M1264 304h-3M16 320h3M1264 320h-3M16 336h7M1264 336h-7M16 352h3M1264 352h-3M16 368h3M1264 368h-3M16 384h3M1264 384h-3M16 400h3M1264 400h-3" stroke="#3B3934" stroke-width="1"/>
+<path d="M6 16h20M16 6v20" stroke="#77726A" stroke-width="1"/><circle cx="16" cy="16" r="4" fill="none" stroke="#77726A" stroke-width="1"/>
+<path d="M1254 16h20M1264 6v20" stroke="#77726A" stroke-width="1"/><circle cx="1264" cy="16" r="4" fill="none" stroke="#77726A" stroke-width="1"/>
+<path d="M6 404h20M16 394v20" stroke="#77726A" stroke-width="1"/><circle cx="16" cy="404" r="4" fill="none" stroke="#77726A" stroke-width="1"/>
+<path d="M1254 404h20M1264 394v20" stroke="#77726A" stroke-width="1"/><circle cx="1264" cy="404" r="4" fill="none" stroke="#77726A" stroke-width="1"/>
+<rect x="90.0" y="155.0" width="260" height="110" fill="#1C1B17" stroke="#9A4A27" stroke-width="1"/>
+<rect x="90.0" y="155.0" width="4" height="110" fill="#E0612B"/>
+<text x="110.0" y="181.0" font-family="ui-monospace, SFMono-Regular, Menlo, Consolas, 'Liberation Mono', monospace" font-size="10.5" font-weight="400" fill="#77726A" text-anchor="start" letter-spacing="2">SA-01</text>
+<text x="110.0" y="205.0" font-family="ui-monospace, SFMono-Regular, Menlo, Consolas, 'Liberation Mono', monospace" font-size="17" font-weight="700" fill="#ECE6D8" text-anchor="start" letter-spacing="3">TALOS</text>
+<text x="110.0" y="249.0" font-family="ui-monospace, SFMono-Regular, Menlo, Consolas, 'Liberation Mono', monospace" font-size="10" font-weight="400" fill="#9A4A27" text-anchor="start" letter-spacing="1.5">S-03 · S-04</text>
+<rect x="570.0" y="60.0" width="260" height="100" fill="#1C1B17" stroke="#3B3934" stroke-width="1"/>
+<rect x="570.0" y="60.0" width="4" height="100" fill="#3B3934"/>
+<text x="590.0" y="86.0" font-family="ui-monospace, SFMono-Regular, Menlo, Consolas, 'Liberation Mono', monospace" font-size="10.5" font-weight="400" fill="#77726A" text-anchor="start" letter-spacing="2">SA-02</text>
+<text x="590.0" y="110.0" font-family="ui-monospace, SFMono-Regular, Menlo, Consolas, 'Liberation Mono', monospace" font-size="17" font-weight="700" fill="#ECE6D8" text-anchor="start" letter-spacing="3">COPPERLINE</text>
+<text x="590.0" y="144.0" font-family="ui-monospace, SFMono-Regular, Menlo, Consolas, 'Liberation Mono', monospace" font-size="10" font-weight="400" fill="#9A4A27" text-anchor="start" letter-spacing="1.5">S-01 · S-03</text>
+<rect x="570.0" y="260.0" width="260" height="100" fill="#1C1B17" stroke="#3B3934" stroke-width="1"/>
+<rect x="570.0" y="260.0" width="4" height="100" fill="#3B3934"/>
+<text x="590.0" y="286.0" font-family="ui-monospace, SFMono-Regular, Menlo, Consolas, 'Liberation Mono', monospace" font-size="10.5" font-weight="400" fill="#77726A" text-anchor="start" letter-spacing="2">SA-03</text>
+<text x="590.0" y="310.0" font-family="ui-monospace, SFMono-Regular, Menlo, Consolas, 'Liberation Mono', monospace" font-size="17" font-weight="700" fill="#ECE6D8" text-anchor="start" letter-spacing="3">WATCHINGEYE</text>
+<text x="590.0" y="344.0" font-family="ui-monospace, SFMono-Regular, Menlo, Consolas, 'Liberation Mono', monospace" font-size="10" font-weight="400" fill="#9A4A27" text-anchor="start" letter-spacing="1.5">S-04 · S-02</text>
+<rect x="1030.0" y="165.0" width="180" height="90" fill="#161512" stroke="#3B3934" stroke-width="1" stroke-dasharray="4 4"/>
+
+<text x="1050.0" y="191.0" font-family="ui-monospace, SFMono-Regular, Menlo, Consolas, 'Liberation Mono', monospace" font-size="10.5" font-weight="400" fill="#77726A" text-anchor="start" letter-spacing="2">SA-0N</text>
+<text x="1050.0" y="215.0" font-family="ui-monospace, SFMono-Regular, Menlo, Consolas, 'Liberation Mono', monospace" font-size="17" font-weight="700" fill="#77726A" text-anchor="start" letter-spacing="3">NEXT</text>
+<path d="M350 180H430V95H570" fill="none" stroke="#A8A296" stroke-width="1.2" stroke-dasharray="4 3" marker-end="url(#arrow)"/>
+<path id="back-cl" d="M570 135H460V200H350" fill="none" stroke="#E0612B" stroke-width="1.4" marker-end="url(#arrow-signal)"/>
+<circle r="3" fill="#E0612B"><animateMotion dur="3.6s" begin="0s" repeatCount="indefinite"><mpath href="#back-cl"/></animateMotion></circle>
+<text x="515.0" y="127.0" font-family="ui-monospace, SFMono-Regular, Menlo, Consolas, 'Liberation Mono', monospace" font-size="10" font-weight="400" fill="#E0612B" text-anchor="middle" letter-spacing="1.8">BOARDS</text>
+<path d="M350 240H430V325H570" fill="none" stroke="#A8A296" stroke-width="1.2" stroke-dasharray="4 3" marker-end="url(#arrow)"/>
+<path id="back-we" d="M570 285H460V220H350" fill="none" stroke="#E0612B" stroke-width="1.4" marker-end="url(#arrow-signal)"/>
+<circle r="3" fill="#E0612B"><animateMotion dur="3.6s" begin="0s" repeatCount="indefinite"><mpath href="#back-we"/></animateMotion></circle>
+<text x="515.0" y="303.0" font-family="ui-monospace, SFMono-Regular, Menlo, Consolas, 'Liberation Mono', monospace" font-size="10" font-weight="400" fill="#E0612B" text-anchor="middle" letter-spacing="1.8">UI CHECKS</text>
+<path d="M830 110H960V190H1030" fill="none" stroke="#3B3934" stroke-width="1.2" stroke-dasharray="4 3" marker-end="url(#arrow)"/>
+<path d="M830 310H960V230H1030" fill="none" stroke="#3B3934" stroke-width="1.2" stroke-dasharray="4 3" marker-end="url(#arrow)"/>
 </svg>

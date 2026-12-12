@@ -40,15 +40,19 @@ These are not independent systems. They form a continuous loop between thought a
 
 ### `03` &nbsp;The compounding loop, on record
 
-Every undertaking has two outputs: **the intended creation**, and **an improvement to the system that created it.** This has already happened once, all the way round:
+Every undertaking has two outputs: **the intended creation**, and **an improvement to the system that created it.**
 
-<img src="https://raw.githubusercontent.com/Slightly-Autonomous/.github/main/profile/assets/lineage.svg" alt="Talos's PCB tooling was spun out as Copperline. Copperline's UI sweep was extracted as watchingeye. watchingeye now verifies Talos's web UI, closing the loop." width="100%">
+Talos, a home security platform, needed two things the laboratory did not have: a way to design its circuit boards with an agent, and a way to check that its interface tells the truth. Each became a program of its own, built in parallel. Copperline now designs Talos's boards; watchingeye now checks Talos's web UI. Neither belongs to Talos: both are there for whatever is built next.
+
+<img src="https://raw.githubusercontent.com/Slightly-Autonomous/.github/main/profile/assets/lineage.svg" alt="Talos needed circuit boards and a way to check its interface. Each became its own program, in parallel: Copperline designs Talos's boards, watchingeye checks Talos's web UI. Both carry forward to the next program." width="100%">
 
 | | Program | What it is | Subsystems | Left behind |
 | :-- | :-- | :-- | :-- | :-- |
 | `SA-01` | [**talos**](https://github.com/Slightly-Autonomous/talos) | Local-first spatial security and automation platform: sensor nodes, a hub that owns every event, a deterministic digital twin | `S-03` `S-04` | Hardware contracts, a twin that runs production logic in CI, board tooling |
 | `SA-02` | [**copperline**](https://github.com/Slightly-Autonomous/copperline) | A studio where a person and an AI agent design circuit boards together | `S-01` `S-03` | An agent interface to KiCad boards, reviewable board changes |
 | `SA-03` | [**watchingeye**](https://github.com/Slightly-Autonomous/watchingeye) | Agentic UI verification: tells you when a UI lies, and hands you a test that proves it | `S-04` `S-02` | A seeded, model-free check that any agent-built web UI can run |
+
+In the drawing, a dashed line is a need going out and a solid line is the capability coming back.
 
 Projects are temporary. Capabilities accumulate.
 

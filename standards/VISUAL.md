@@ -8,29 +8,35 @@ type, subsystem designations, and phosphor green used only for live signals. All
 
 | Element | Rule |
 | :-- | :-- |
-| Ground | `#0B0D0E`, with a 16 px fine grid (`#151A1D`) and an 80 px major grid (`#1D2428`) |
-| Frame | 1 px `#2A3337`, inset 16 px, ruler ticks every 16 px (long every 80), registration marks in the corners |
-| Title block | Bottom right: `DWG <designation> · REV <yyyy.mm>` |
+| Ground | `#161512` graphite, with a 16 px fine grid (`#1D1C19`) and an 80 px major grid (`#262521`) |
+| Frame | 1 px `#3B3934`, inset 16 px, ruler ticks every 16 px (long every 80), registration marks in the corners |
 | Widths | Banners 1280 × 320 (profile) or 1280 × 240 (repository); diagrams 1280 wide |
 
 ## Colour
 
+The palette of a drawing office, not a screen: graphite, bone, and one safety orange.
+
 | Role | Value | Use |
 | :-- | :-- | :-- |
-| Bright | `#E2E6E8` | Titles and station names |
-| Steel | `#8C979D` | Body text, primary lines |
-| Metal | `#5E6A70` | Annotations, drawing numbers |
-| Rule | `#2A3337` | Frames, connectors, grids |
-| Panel | `#101416` | Stations and title blocks |
-| Phosphor | `#4BE38A` | **Signals only**: status, the flow through a loop, a lit subsystem. Never decoration. |
-| Amber | `#D9A441` | Caution only |
+| Bone | `#ECE6D8` | Names |
+| Steel | `#A8A296` | Lines, secondary words |
+| Metal | `#77726A` | Designations, small labels |
+| Rule | `#3B3934` | Frames, connectors, grids |
+| Panel | `#1C1B17` | Stations |
+| Signal | `#E0612B` | **Signals only**: flow along a path, a lit subsystem, the station that leads. Never decoration. |
 
-One accent. No gradients beyond the vignette, no purple, no stock imagery, no AI glyphs.
+No glows, no gradients, no neon, no purple, no stock or AI imagery. Stations are plain boxes; a lit one carries a
+signal bar on its left edge. Ring stations are datum points (an open circle with a centre).
+
+## Words
+
+Drawings carry names and marks, not sentences. A label is one or two words. Explanations go in the README beside
+the drawing, and in its alt text.
 
 ## Type
 
-Monospace throughout (`ui-monospace, SFMono-Regular, Menlo, Consolas, monospace`). Titles bold, upper case,
-letter-spaced. Labels upper case with tracking. Sentences in sentence case. Never below 9.5 px.
+Monospace throughout (`ui-monospace, SFMono-Regular, Menlo, Consolas, monospace`). Names bold, upper case,
+letter-spaced. Never below 9.5 px.
 
 ## Designations
 
@@ -38,13 +44,12 @@ letter-spaced. Labels upper case with tracking. Sentences in sentence case. Neve
 | :-- | :-- | :-- |
 | `S-00`…`S-04` | Subsystems: Command, Intelligence, Infrastructure, Machinery, Observation | `S-03 MACHINERY` |
 | `SA-NN` | A program (repository), numbered in order of creation, never reused | `SA-01 TALOS` |
-| `DWG SA-NNN` | A drawing in this set | `DWG SA-001` |
 
 A program lists the subsystems it serves; its banner lights them on the mark.
 
 ## Motion
 
-Allowed: a phosphor pulse travelling a real flow path, a status light breathing. Periods of 2 s or more, nothing
+Allowed: a signal pulse travelling a real flow path, a status light breathing. Periods of 2 s or more, nothing
 that flashes. Every graphic must read correctly as a still image.
 
 ## Names
