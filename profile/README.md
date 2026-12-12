@@ -46,11 +46,13 @@ Talos, a home security platform, needed two things the laboratory did not have: 
 
 <img src="https://raw.githubusercontent.com/Slightly-Autonomous/.github/main/profile/assets/lineage.svg" alt="Talos needed circuit boards and a way to check its interface. Each became its own program, in parallel: Copperline designs Talos's boards, watchingeye checks Talos's web UI. Both carry forward to the next program." width="100%">
 
+<!-- generated:programs sha=79a399ae2d43 -->
 | | Program | What it is | Subsystems | Left behind |
 | :-- | :-- | :-- | :-- | :-- |
 | `SA-01` | [**talos**](https://github.com/Slightly-Autonomous/talos) | Local-first spatial security and automation platform: sensor nodes, a hub that owns every event, a deterministic digital twin | `S-03` `S-04` | Hardware contracts, a twin that runs production logic in CI, board tooling |
 | `SA-02` | [**copperline**](https://github.com/Slightly-Autonomous/copperline) | A studio where a person and an AI agent design circuit boards together | `S-01` `S-03` | An agent interface to KiCad boards, reviewable board changes |
 | `SA-03` | [**watchingeye**](https://github.com/Slightly-Autonomous/watchingeye) | Agentic UI verification: tells you when a UI lies, and hands you a test that proves it | `S-04` `S-02` | A seeded, model-free check that any agent-built web UI can run |
+<!-- /generated:programs -->
 
 In the drawing, a dashed line is a need going out and a solid line is the capability coming back.
 

@@ -20,3 +20,52 @@ Every program documents itself the same way, so any of them can be picked up by 
   and in the organisation's lineage table.
 - **No placeholders.** No empty sections, no "coming soon", no repository before there is code.
 - Plain language over marketing. No badges beyond CI status, no emoji.
+
+## Keeping docs current, and trim
+
+Docs come in four kinds, and each is kept current a different way. A model only ever touches prose.
+
+| Kind | Examples | Kept current by |
+| :-- | :-- | :-- |
+| `generated` | the home page's program table, banners, STATE.md | the code that writes it, between hashed markers |
+| `checked` | commands, links, image paths in any doc | the shared docs check, in CI |
+| `prose` | README intros, how-tos, architecture overviews | the person or agent changing what it describes, in the same change; MIND catches what slips |
+| `record` | decision records, open decisions | written once; a change gets a new record |
+
+- **Update docs in the change that makes them wrong.** If you change something a doc `describes`, update the doc in the same change. If it truly needs no update, write `docs: n/a` in the PR or commit.
+- **One fact, one place.** Link to where a fact lives; don't copy it. The check flags long paragraphs that appear in two docs.
+- **Trim as you go.** A docs change shouldn't grow a doc past its `max_lines`. Delete sections that describe things that are gone.
+- **Generated blocks are not hand-edited.** Content between `<!-- generated:NAME sha=… -->` and `<!-- /generated:NAME -->` is rewritten by its generator, and the check fails if the hash doesn't match.
+
+### `docs.yaml`
+
+Each repository lists its docs at the root:
+
+```yaml
+docs:
+  - path: README.md
+    kind: prose            # generated | checked | prose | record
+    describes: [src/cli.ts, package.json]   # code this doc explains; changes there without a doc change are drift
+    max_lines: 260
+    sections: [Status]     # headings that must exist
+  - path: docs/decisions/
+    kind: record
+```
+
+The shared check runs in every repository's CI:
+
+```yaml
+  docs:
+    uses: Slightly-Autonomous/.github/.github/workflows/docs.yml@main
+```
+
+Run it locally with `python3 tools/docs_check.py --repo <path>` from this repository. It fails on errors: missing docs, broken links or images, missing script files or package scripts, missing required sections, docs over their line limit, hand-edited generated blocks, and `describes` paths that no longer exist. On a pull request, it warns when described code changed and the doc didn't. It runs no model.
+
+### When MIND spends tokens on docs
+
+MIND reads the same check every day for free. It starts a docs pass, run by cortex as a draft PR limited to doc files, only when one of these happens:
+- a check fails;
+- a doc's drift (commits to the code it describes since the doc last changed) crosses the threshold, and that code has been quiet for 3 days;
+- a release is tagged.
+
+It never starts one per commit, on unfinished branches, or for generated blocks, and there's a weekly budget per repository.
